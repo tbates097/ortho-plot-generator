@@ -1,0 +1,28 @@
+ant:
+<ant>
+  <mkdir dir="K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_redistribution" />
+  <mkdir dir="K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_testing" />
+  <mkdir dir="K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_redistribution_files_only" />
+</ant>
+mcc -C -o OrthoPlot -W WinMain:OrthoPlot -T link:exe -d 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_testing' -v 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlotGUI.m' -a 'K:\1. Mechanical\EngineeringTools\Matlab\AerotechFooter.m' -a 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\CreateOrthoDoc.m' -a 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\CreateOrthoPlot.m' -a 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\HorizontalLOGO_black_blue.bmp' -a 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlotGUI.fig' -a 'K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\Square.bmp' 
+[Warning: Function format has the same name as a MATLAB builtin. We suggest you
+rename the function to avoid a potential name conflict.] 
+Compiler version: 5.2 (R2014b)
+Dependency analysis by REQUIREMENTS.
+Begin validation of MEX files: Wed Feb 07 16:24:20 2018
+End validation of MEX files: Wed Feb 07 16:24:20 2018
+[Warning: Adding path "K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot" to
+Compiler path instance.] 
+Parsing file "K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlotGUI.m"
+	(Referenced from: "Compiler Command Line").
+Deleting 0 temporary MEX authorization files.
+Generating file "K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_testing\readme.txt".
+Packaging...
+Adding custom icon C:\Program Files\MATLAB\R2014b\toolbox\compiler\Resources\default_icon.ico to K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_testing\OrthoPlot.exe.
+Attempting to embed the CTF archive into the application K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_testing\OrthoPlot.exe.
+Finished embedding CTF archive. Deleting the external CTF archive.
+Creating the bundle...
+Failed to embed install bundle, K:\6. Common\Shared\MShoupe\Matlab Compiler\OrthoPlot\OrthoPlot\for_redistribution\bundle.zip, in the installer.
+Update resource failed: 110
+Failed to create the web based installer.
+No installer package created.

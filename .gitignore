@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# Aerotech
+*.a1lib
+*.a1exe
+
+# Other
+Reference/
+dist/
+build/
+obj/
+out/
+.vs/
+.vscode/
+*.ogm
+*.OGM
+*.png
+*.bak
+*.BAK
+~*
+*~
+
